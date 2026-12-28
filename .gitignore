@@ -1,0 +1,20 @@
+# Черновики и рабочие файлы (не для сайта)
+backups/
+docx_media/
+*.docx
+docx_text.txt
+Concept*.tsx
+Leads.tsx
+songs.ts
+styles.css
+catalog_page.html
+catalog_raw.json
+test_site.js
+server.log
+IMG_*.JPEG
+IMG_*.jpg
+Wan_Image_Generate_*.PNG
+
+# Системное
+.DS_Store
+Thumbs.db
